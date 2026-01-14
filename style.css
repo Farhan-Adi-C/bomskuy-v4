@@ -1,0 +1,181 @@
+body {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+#welcome {
+    position: absolute;
+    display: grid;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   /* display: none; */
+}
+
+
+
+/* #welcome img {
+    width: 400px;
+    height: 120px;
+} */
+
+#username {
+    width: 320px;
+    height: 40px;
+    background-color: rgb(235, 123, 18);
+    color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+#username::placeholder {
+    color: white;
+}
+
+#level {
+     width: 325px;
+    height: 40px;
+    background-color: rgb(235, 123, 18);
+    color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+#buttonPlay{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    width: 150px;
+    margin-top: 10px;
+    border-radius: 5px;
+    margin-right: 20px;
+    height: 35px;
+}
+
+#buttonIntruction {
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    width: 150px;
+    margin-top: 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+     height: 35px;
+}
+
+#modalIntruction {
+    width: 1000px;
+    height: 800px;
+    background-color: rgba(0, 0, 0, .8);
+    margin: 0 auto;
+    position: fixed;
+    top: 80px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    color: white;
+
+    
+}
+
+#modalIntruction h1 {
+    font-size: 40px;
+}
+
+#modalIntruction ol li{
+    text-align: left;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+#closeIntruction {
+    position: absolute;
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    color: white;
+    right: 0;
+    font-size: 25px;
+    font-weight: bolder;
+    border-radius: 5px;
+}
+
+#gameover {
+    width: 1000px;
+    height: 600px;
+    background-color: rgb(41, 41, 41);
+    text-align: center;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    position: fixed;
+    color: white;
+    display: none;
+    
+}
+
+#gameover h1 {
+    font-size: 50px;
+    margin-top: 90px;
+}
+
+#gameover h3 {
+    font-size: 25px;
+}
+
+#gameover img {
+    width: 45px;
+    height: 45px;
+}
+
+.image-gameover span {
+    margin-right: 20px;
+    font-size: 20px;
+}
+
+.image-gameover img {
+    margin-right: 20px;
+}
+
+#leaderboard {
+    width: 1000px;
+    height: 600px;
+    background-color: rgb(41, 41, 41);
+    text-align: center;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    position: fixed;
+    color: white;
+    display: none;
+    font-size: 20px;
+    
+}
+
+
+#leaderboard h1 {
+    font-size: 50px;
+    margin-top: 90px;
+}
+
+#leaderboard table{
+    margin: 0 auto;
+    width: 600px;
+}
+
+#leaderboard img {
+    width: 50px;
+    height: 50px;
+}
+
+#leaderboard td {
+    border-bottom: 1px solid white;
+}

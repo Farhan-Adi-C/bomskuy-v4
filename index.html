@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bomskuy-v4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcome">
+        <img src="./images/logo.png" alt="">
+        <input type="text" id="username" placeholder="Input Username">
+        <select name="level" id="level">
+            <option value=" " disabled selected>Select Level</option>
+            <option value="easy">easy</option>
+            <option value="medium">medium</option>
+            <option value="hard">hard</option>
+        </select>
+        <div style="display: flex; justify-content: center;">
+            <button id="buttonPlay" >Play</button>
+            <button id="buttonIntruction">Intruction</button>
+        </div>
+    </div>
+
+    <div id="modalIntruction">
+        <button id="closeIntruction">X</button>
+        <h1>How To Play Game</h1>
+        <ol>
+            <li>Input Username</li>
+            <li>Put the Bomb</li>
+            <li>Blow up as many walls as possible</li>
+            <li>Blow up enemies</li>
+            <li>enjoy!</li>
+        </ol>
+    </div>
+
+    <div id="gameover">
+        <h1>Game Over</h1>
+        <h3>Good Job <span id="usernameSpan"></span> your time <span id="timeSpan"></span> with results:</h3>
+        <div class="image-gameover" style="display: flex; justify-content: center; align-items: center;">
+            <img src="./images/wall_crack.png" alt="">
+            <h4> = <span id="WallCrackSpan"></span></h4>
+            <img src="./images/tnt.png" alt="">
+            <h4> = <span id="tntSpan"></span></h4>
+            <img src="./images/ice.png" alt="">
+            <h4> = <span id="iceSpan"></span></h4>
+        </div>
+        <div style="display: flex; justify-content: center; color: white; margin-top: 50px;">
+            <button id="buttonSaveScore" style="background-color:rgb(235, 123, 18); width: 150px; height: 40px; border-radius: 50px; color: white; font-size: 20px; margin-right: 30px;">Save Score</button>
+            <button id="buttonLeaderboard" style="background-color:rgb(14, 108, 231); width: 150px; height: 40px; border-radius: 50px; color: white; font-size: 20px;">Leaderboards</button> 
+        </div>
+    </div> 
+
+
+    <div id="leaderboard">
+        <h1>Leaderboards</h1>
+        <table id="table">
+            
+            
+        </table>
+        <div style="display: flex; justify-content: center; color: white; margin-top: 50px;">
+            <button id="buttonPlayAgain" style="background-color:rgb(235, 123, 18); width: 150px; height: 40px; border-radius: 50px; color: white; font-size: 20px; margin-right: 30px;">Play Again</button>
+            <button id="buttonReset" style="background-color:rgb(14, 108, 231); width: 150px; height: 40px; border-radius: 50px; color: white; font-size: 20px;">Reset</button> 
+        </div>
+    </div> 
+
+
+    <canvas id="canvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
